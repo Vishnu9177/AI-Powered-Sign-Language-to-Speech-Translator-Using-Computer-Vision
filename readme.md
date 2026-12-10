@@ -50,6 +50,3 @@ A real-time hand sign language recognition project built with **Python**, **Open
    Press `q` or `ESC` to close the webcam window.
 
 ---
-
-Developed by **Rahul Dhar**  
-B.Tech CSE | Vidya Jyothi Institute of Technology
